@@ -24,46 +24,46 @@ Added to the default trades:
 Edited almost all trades to 32 gold ingots
 
 ### Unstructured:
-Increased emeralds in the loot chests at Trader Camps
-Added more biomes for the Trader Camp to spawn in and reduced spacing and separation
+- Increased emeralds in the loot chests at Trader Camps
+- Added more biomes for the Trader Camp to spawn in and reduced spacing and separation
 
 ### Ad Astra:
-Increased frequency of Meteors
-Reduced frequency of Oil Wells
+- Increased frequency of Meteors
+- Reduced frequency of Oil Wells
 
 ### Alex's Mobs:
-Changed loot table of Leafcutter Ant Queen, Raccoon, Moose and Rattlesnake to always drop
-Increased spawning of Seals, Moose, Gazelles, Blobfish, Grizzly Bear, Bison, Platypus and Seagulls and reduced spawning of Flies, Terrapins and Catfish
+- Changed loot table of Leafcutter Ant Queen, Raccoon, Moose and Rattlesnake to always drop
+- Increased spawning of Crocodiles, Seals, Moose, Gazelles, Blobfish, Grizzly Bear, Bison, Platypus and Seagulls and reduced spawning of Flies, Terrapins and Catfish
 
 ### Oh The Biomes You'll Go:
-Removed items from Wandering Trader trades
+- Removed items from Wandering Trader trades
 
 ### Dungeons Arise:
-Removed several dungeons that don't make sense for a bingo game
+- Removed several dungeons that don't make sense for a bingo game
 
 ### Ecologics:
-Increased frequency of Walnut Trees
+- Increased frequency of Walnut Trees
 
 ### Naturalist:
-Increased spawn number of Coral Snakes
-Changed Bear and Rattlesnake drops to Alex's Mobs counterpart
-Added spawn biomes to Coral Snake and Deer
+- Increased spawn number of Coral Snakes
+- Changed Bear and Rattlesnake drops to Alex's Mobs counterpart
+- Added spawn biomes to Coral Snake and Deer
 
 ### Graveyard:
-Increased frequency of Crypts, Haunted Houses, Small Graveyards, Large Graveyards and Memorial Trees
-Added spawn biomes to Crypts, Haunted Houses, Small Graveyards, Small Desert Graveyards and Large Graveyards
+- Increased frequency of Crypts, Haunted Houses, Small Graveyards, Large Graveyards and Memorial Trees
+- Added spawn biomes to Crypts, Haunted Houses, Small Graveyards, Small Desert Graveyards and Large Graveyards
 
 ### Hostile Villages:
 Changed mob pairs to:
-villageEntityTypes = ["minecraft:husk;minecraft:slime;4;1", "minecraft:goat;minecraft:slime;4;1", "minecraft:rabbit;minecraft:wither_skeleton;4;1", "minecraft:goat;minecraft:stray;4;1", "minecraft:husk;minecraft:wither_skeleton;4;1", "minecraft:rabbit;minecraft:witch;4;1", "minecraft:stray;minecraft:pillager;4;1"]
+- villageEntityTypes = ["minecraft:husk;minecraft:slime;4;1", "minecraft:goat;minecraft:slime;4;1", "minecraft:rabbit;minecraft:wither_skeleton;4;1", "minecraft:goat;minecraft:stray;4;1", "minecraft:husk;minecraft:wither_skeleton;4;1", "minecraft:rabbit;minecraft:witch;4;1", "minecraft:stray;minecraft:pillager;4;1"]
 Changed Loot Tables for chest to:
-loottables = ["minecraft:chests/bastion_treasure", "minecraft:chests/abandoned_mineshaft", "minecraft:chests/simple_dungeon"]
-Decreased village population size
+- loottables = ["minecraft:chests/bastion_treasure", "minecraft:chests/abandoned_mineshaft", "minecraft:chests/simple_dungeon"]
+- Decreased village population size
 
 ### Delightful:
-Disallow Pumpkin Pie overhaul
-Increase Cantaloupe generation
+- Disallow Pumpkin Pie overhaul
+- Increase Cantaloupe generation
 
 ### Farmers Delight:
-Disallow sale of FD items by Wandering Trader
-Increase Wild Rice and Wild Beetroot generation
+- Disallow sale of Farmers Delight items by Wandering Trader
+- Increase Wild Rice and Wild Beetroot generation
