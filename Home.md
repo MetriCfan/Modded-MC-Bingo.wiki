@@ -33,7 +33,7 @@ Edited almost all trades to 32 gold ingots
 
 ### Alex's Mobs:
 - Changed loot table of Leafcutter Ant Queen, Raccoon, Moose and Rattlesnake to always drop
-- Increased spawning of Crocodiles, Seals, Moose, Gazelles, Blobfish, Grizzly Bear, Bison, Platypus and Seagulls and reduced spawning of Flies, Terrapins and Catfish
+- Increased spawning of Crocodiles, Seals, Moose, Gazelles, Blobfish, Grizzly Bear, Bison and Seagulls and reduced spawning of Flies and Catfish
 
 ### Oh The Biomes You'll Go:
 - Removed items from Wandering Trader trades
