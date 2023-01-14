@@ -10,6 +10,7 @@
 - Ruined Portals have been edited to generate the Giant Portal more regularly
 - Savanna Village houses have had cactus added to the chest loot table
 - Chickens have a chance to drop eggs on killing them
+- Chickens, cows, rabbits and salmon have had extra spawning implemented due to mod mobs dominating the cap
 - Witch drops are skewed towards redstone and glowstone
 - Standing under a bees nest will force any bees inside it to exit making honey production faster
 - Dungeons have had their frequency increased
