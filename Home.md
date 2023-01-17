@@ -1,4 +1,4 @@
-# Welcome to the Modded-MC-Bingo-using-the-Bongo-Mod wiki!
+# Welcome to the Modded-MC-Bingo wiki!
 
 ## This page lists all the configuration and datapack customisations
 
