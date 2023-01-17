@@ -22,7 +22,7 @@ Added to the default trades:
 - Biomes O Plenty flowers
 - Oh The Biomes You'll Go saplings and flowers
 - Enhanced Farming seeds
-Edited almost all trades to 32 gold ingots
+- Edited almost all trades to 32 gold ingots
 
 ### Unstructured:
 - Increased emeralds in the loot chests at Trader Camps
