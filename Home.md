@@ -18,10 +18,10 @@
 
 ### Farming for Blockheads:
 Added to the default trades:
-- farmers delight courtesy of seanimusprime
-- biomes o plenty flowers
-- oh the biomes you'll go saplings and flowers
-- enhanced farming seeds
+- Farmers Delight courtesy of seanimusprime
+- Biomes O Plenty flowers
+- Oh The Biomes You'll Go saplings and flowers
+- Enhanced Farming seeds
 Edited almost all trades to 32 gold ingots
 
 ### Unstructured:
